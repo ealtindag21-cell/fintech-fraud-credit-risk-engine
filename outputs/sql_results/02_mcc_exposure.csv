@@ -1,0 +1,7 @@
+merchant_category,tx_count,fraud_count,fraud_rate_pct,avg_ticket_eur,fraud_loss_eur
+Luxury Retail,2443,191,7.82,778.16,172380.99
+Electronics,3996,221,5.53,426.25,114881.12
+Travel & Airlines,3507,170,4.85,589.73,113871.23
+Digital Goods,4567,284,6.22,159.69,51031.87
+Groceries,6028,53,0.88,85.87,5379.16
+Dining,4459,37,0.83,64.42,1974.04

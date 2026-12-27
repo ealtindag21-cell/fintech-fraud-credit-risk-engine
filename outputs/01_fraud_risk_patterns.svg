@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 450" width="940" height="450">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }</style>
+<text x="40" y="36" font-size="19.5" font-weight="700" fill="#0b1c36">European Payment Fraud Exposure: Merchant Categories &amp; Channels</text>
+<text x="40" y="57" font-size="12.5" fill="#64748b">25,000 European Card Transactions | Fraud Loss (EUR) by Category &amp; Channel Fraud Rate (%)</text>
+<text x="40" y="88" font-size="13" font-weight="700" fill="#0f172a">A. Fraud Loss (EUR) by Merchant Category</text>
+<text x="145" y="129.8" text-anchor="end" font-size="11.5" font-weight="600" fill="#334155">Luxury Retail</text>
+<rect x="155" y="112.8" width="230.4" height="26" rx="4" fill="#dc2626"/>
+<text x="393.4" y="129.8" font-size="11" font-weight="700" fill="#dc2626">€172.4k (7.8%)</text>
+<text x="145" y="177.2" text-anchor="end" font-size="11.5" font-weight="600" fill="#334155">Electronics</text>
+<rect x="155" y="160.2" width="153.6" height="26" rx="4" fill="#dc2626"/>
+<text x="316.6" y="177.2" font-size="11" font-weight="700" fill="#dc2626">€114.9k (5.5%)</text>
+<text x="145" y="224.8" text-anchor="end" font-size="11.5" font-weight="600" fill="#334155">Travel &amp; Airlines</text>
+<rect x="155" y="207.8" width="152.2" height="26" rx="4" fill="#16335e"/>
+<text x="315.2" y="224.8" font-size="11" font-weight="700" fill="#16335e">€113.9k (4.8%)</text>
+<text x="145" y="272.2" text-anchor="end" font-size="11.5" font-weight="600" fill="#334155">Digital Goods</text>
+<rect x="155" y="255.2" width="68.2" height="26" rx="4" fill="#16335e"/>
+<text x="231.2" y="272.2" font-size="11" font-weight="700" fill="#16335e">€51.0k (6.2%)</text>
+<text x="145" y="319.8" text-anchor="end" font-size="11.5" font-weight="600" fill="#334155">Groceries</text>
+<rect x="155" y="302.8" width="7.2" height="26" rx="4" fill="#16335e"/>
+<text x="170.2" y="319.8" font-size="11" font-weight="700" fill="#16335e">€5.4k (0.9%)</text>
+<text x="145" y="367.2" text-anchor="end" font-size="11.5" font-weight="600" fill="#334155">Dining</text>
+<rect x="155" y="350.2" width="2.6" height="26" rx="4" fill="#16335e"/>
+<text x="165.6" y="367.2" font-size="11" font-weight="700" fill="#16335e">€2.0k (0.8%)</text>
+<line x1="155" y1="102" x2="155" y2="387" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="530" y="88" font-size="13" font-weight="700" fill="#0f172a">B. Fraud Rate (%) by Channel &amp; Geography</text>
+<rect x="560.4" y="148.3" width="58" height="191.7" rx="4" fill="#dc2626"/>
+<text x="589.4" y="141.3" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">9.5%</text>
+<text x="589.4" y="358" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Cross-Border</text>
+<text x="589.4" y="372" text-anchor="middle" font-size="10" fill="#64748b">Online (CNP)</text>
+<rect x="649.1" y="254.7" width="58" height="85.3" rx="4" fill="#d97706"/>
+<text x="678.1" y="247.7" text-anchor="middle" font-size="12.5" font-weight="700" fill="#d97706">4.2%</text>
+<text x="678.1" y="358" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Domestic</text>
+<text x="678.1" y="372" text-anchor="middle" font-size="10" fill="#64748b">Online (CNP)</text>
+<rect x="737.9" y="287.1" width="58" height="52.9" rx="4" fill="#d97706"/>
+<text x="766.9" y="280.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#d97706">2.6%</text>
+<text x="766.9" y="358" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Cross-Border</text>
+<text x="766.9" y="372" text-anchor="middle" font-size="10" fill="#64748b">POS</text>
+<rect x="826.6" y="322.7" width="58" height="17.3" rx="4" fill="#16335e"/>
+<text x="855.6" y="315.7" text-anchor="middle" font-size="12.5" font-weight="700" fill="#16335e">0.9%</text>
+<text x="855.6" y="358" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Domestic</text>
+<text x="855.6" y="372" text-anchor="middle" font-size="10" fill="#64748b">POS</text>
+<line x1="545" y1="340" x2="900" y2="340" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="40" y="435" font-size="11" fill="#64748b">Source: SQLite Fraud Analytics (sql/fraud_analysis.sql — Queries 2 &amp; 3) | Author: Efe Altindag</text>
+</svg>

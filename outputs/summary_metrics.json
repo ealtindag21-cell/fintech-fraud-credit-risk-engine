@@ -1,0 +1,24 @@
+{
+  "portfolio_kpi": {
+    "total_transactions": 25000,
+    "fraud_transactions": 956,
+    "fraud_rate_pct": 3.82,
+    "total_volume_eur": 7206666.08,
+    "fraud_loss_eur": 459518.41,
+    "fraud_volume_bps_pct": 6.38
+  },
+  "model_metrics": {
+    "roc_auc": 0.902,
+    "pr_auc": 0.3945
+  },
+  "optimal_decision_policy": {
+    "optimal_threshold": 0.26,
+    "fraud_recall_pct": 75.4,
+    "fraud_eur_blocked_test": 75287.86,
+    "fraud_eur_capture_pct": 79.3,
+    "false_declines_test": 571,
+    "false_decline_rate_pct": 11.88,
+    "net_savings_test_eur": 61012.86,
+    "annualised_net_savings_est_eur": 305064.3
+  }
+}

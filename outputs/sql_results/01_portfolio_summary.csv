@@ -1,0 +1,2 @@
+total_transactions,fraud_transactions,fraud_rate_pct,total_volume_eur,fraud_loss_eur,fraud_volume_bps_pct
+25000,956,3.82,7206666.08,459518.41,6.38

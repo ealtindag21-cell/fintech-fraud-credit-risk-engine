@@ -1,0 +1,5 @@
+geo_type,channel,tx_count,fraud_rate_pct,fraud_loss_eur
+Cross-Border,Card-Not-Present (Online),3758,9.53,161717.0
+Domestic,Card-Not-Present (Online),10881,4.24,226871.47
+Cross-Border,Card Present (POS),2700,2.63,40132.07
+Domestic,Card Present (POS),7661,0.86,30797.87

@@ -1,0 +1,7 @@
+velocity_band,device_status,tx_count,fraud_rate_pct
+1. Low (0-2 tx/24h),Low Device Trust (<40),1335,11.54
+1. Low (0-2 tx/24h),Trusted Device (>=40),17584,2.43
+2. Medium (3-5 tx/24h),Low Device Trust (<40),415,17.59
+2. Medium (3-5 tx/24h),Trusted Device (>=40),5469,4.9
+3. High Burst (6+ tx/24h),Low Device Trust (<40),19,36.84
+3. High Burst (6+ tx/24h),Trusted Device (>=40),178,15.17

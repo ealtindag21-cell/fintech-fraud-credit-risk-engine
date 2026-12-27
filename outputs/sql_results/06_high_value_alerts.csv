@@ -1,0 +1,26 @@
+tx_id,country,merchant_category,amount_eur,tx_velocity_24h,device_trust_score,country_risk_rank
+TX-019800,Germany,Luxury Retail,3286.65,4,44,1
+TX-007308,Germany,Travel & Airlines,2635.55,2,25,2
+TX-015711,Germany,Travel & Airlines,1771.29,1,26,3
+TX-008948,Germany,Travel & Airlines,1406.53,0,43,4
+TX-008423,Germany,Luxury Retail,1303.41,1,30,5
+TX-002576,Ireland,Travel & Airlines,2025.92,1,26,1
+TX-021351,Ireland,Luxury Retail,1999.27,3,38,2
+TX-019156,Ireland,Travel & Airlines,1113.99,2,39,3
+TX-010208,Ireland,Luxury Retail,1097.07,6,77,4
+TX-012774,Ireland,Electronics,1027.07,6,53,5
+TX-004752,Luxembourg,Travel & Airlines,1654.28,1,40,1
+TX-008451,Luxembourg,Travel & Airlines,1222.43,7,77,2
+TX-006989,Luxembourg,Luxury Retail,1153.33,7,50,3
+TX-004436,Luxembourg,Travel & Airlines,956.71,6,56,4
+TX-005995,Luxembourg,Luxury Retail,898.16,1,40,5
+TX-019051,Netherlands,Luxury Retail,2962.65,8,93,1
+TX-012288,Netherlands,Travel & Airlines,2057.14,2,36,2
+TX-016650,Netherlands,Luxury Retail,1955.46,2,43,3
+TX-016270,Netherlands,Luxury Retail,1086.71,1,44,4
+TX-019434,Netherlands,Luxury Retail,1043.83,0,18,5
+TX-014479,United Kingdom,Luxury Retail,2675.69,4,43,1
+TX-012205,United Kingdom,Travel & Airlines,2102.41,0,13,2
+TX-009494,United Kingdom,Luxury Retail,1890.57,7,23,3
+TX-019467,United Kingdom,Luxury Retail,1567.58,3,38,4
+TX-000868,United Kingdom,Electronics,1528.97,1,33,5

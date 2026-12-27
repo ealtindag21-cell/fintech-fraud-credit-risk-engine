@@ -1,0 +1,6 @@
+country,tx_count,fraud_rate_pct,total_volume_eur,fraud_loss_eur
+United Kingdom,7029,3.61,1990437.95,119189.25
+Ireland,6046,3.59,1709816.72,105235.51
+Germany,4436,4.26,1285169.37,100921.67
+Netherlands,4961,4.23,1478737.41,97204.43
+Luxembourg,2528,3.4,742504.63,36967.55
